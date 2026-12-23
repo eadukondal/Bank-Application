@@ -1,7 +1,7 @@
 # GEN-AI Case Study – Executive Summary Report
 
 ## Details of Submission
-- Participant: Participant Name
+- Participant: Edukondalu Gundeboina
 - Case Study: AI-Powered Banking Fraud Investigation and Dispute Resolution
 - Date: 2026-12-23
 - Overall Score: 94 (out of 100)
